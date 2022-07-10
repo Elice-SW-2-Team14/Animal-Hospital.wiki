@@ -1,7 +1,7 @@
 # 🏠 [Home](Home)
 ## 📅 Planning
 * [기획](기획)
-* Skill spec
+* [화면설계서] (화면설계서)
 * Feature list
 * Demo
 
