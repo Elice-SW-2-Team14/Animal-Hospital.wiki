@@ -13,6 +13,13 @@ https://{도메인}/hostpitalStatus/
 -- | --
 없음 | 없음
 
+
+```Json
+{
+    "name": "test"
+}
+```
+
 <details>
 <summary> <b> 정상동작</b>  </summary>
 <div markdown="1">
@@ -61,7 +68,7 @@ https://{도메인}/hostpitalStatus/:hospStatusId
 
 파라미터 |  
 -- | --
-hospStatusId | 없음
+hospStatusId | 병원상태 _id 값
 
 <details>
 <summary> <b> 정상동작 </b>  </summary>
@@ -91,7 +98,13 @@ https://{도메인}/hostpitalStatus/:hospStatusId
 
 파라미터 |  
 -- | --
-hospStatusId | 없음
+hospStatusId | 병원상태 _id 값
+
+```Json
+{
+    "name": "test1"
+}
+```
 
 <details>
 <summary> <b> 정상동작 </b>  </summary>
@@ -121,7 +134,7 @@ https://{도메인}/hostpitalStatus/:hospStatusId
 
 파라미터 |  
 -- | --
-hospStatusId | 없음
+hospStatusId | 병원상태 _id 값
 
 <details>
 <summary> <b> 정상동작 </b>  </summary>
