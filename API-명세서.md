@@ -3,9 +3,9 @@
 - 첫 번째, URI는 정보의 자원을 표현해야 한다.
 - 두 번째, 자원에 대한 행위는 HTTP Method(GET, POST, PUT, DELETE)로 표현한다.
 
-# GET 유저공유링크 생성
+# POST 병원상태 추가
 ```ruby
-https://{도메인}/user/link
+https://{도메인}/hostpitalStatus/
 
 ```
 
@@ -13,7 +13,25 @@ https://{도메인}/user/link
 -- | --
 없음 | 없음
 
+<details>
+<summary> <b> 정상동작</b>  </summary>
+<div markdown="1">
 
+![image](https://user-images.githubusercontent.com/93240443/178256805-b287e753-79b3-47ab-a9d1-d6bad994d4e7.png)
+
+</div>
+</details>
+<br>
+
+<details>
+<summary> <b> 오류 - 존재하는 이름으로 추가</b>  </summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/93240443/178257023-234d564f-68f5-43f2-9cbd-bf31bf1f3086.png)
+
+</div>
+</details>
+<br>
 
 
 ***
