@@ -107,8 +107,8 @@ https://{도메인}/hostpitalTag/:hospTagId
 
 ```Json
 {
-    "name": "test1"
-    "image: : "ads"
+    "name": "test2"
+    "image": "ads"
 }
 ```
 
