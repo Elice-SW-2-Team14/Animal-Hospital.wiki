@@ -33,6 +33,55 @@ https://{도메인}/hostpitalStatus/
 </details>
 <br>
 
+# GET 병원상태 목록
+```ruby
+https://{도메인}/hostpitalStatus/list
+
+```
+
+파라미터 |  
+-- | --
+없음 | 없음
+
+<details>
+<summary> <b> 정상동작 </b>  </summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/93240443/178259456-d3ebee0e-5d6b-4b4e-8c76-9d96b92db4fa.png)
+
+</div>
+</details>
+<br>
+
+# GET 병원상태 상세내역
+```ruby
+https://{도메인}/hostpitalStatus/:hospStatusId
+
+```
+
+파라미터 |  
+-- | --
+hospStatusId | 없음
+
+<details>
+<summary> <b> 정상동작</b>  </summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/93240443/178256805-b287e753-79b3-47ab-a9d1-d6bad994d4e7.png)
+
+</div>
+</details>
+<br>
+
+<details>
+<summary> <b> 오류 - 존재하는 이름으로 추가</b>  </summary>
+<div markdown="1">
+
+![image](https://user-images.githubusercontent.com/93240443/178257023-234d564f-68f5-43f2-9cbd-bf31bf1f3086.png)
+
+</div>
+</details>
+<br>
 
 ***
 <br>
