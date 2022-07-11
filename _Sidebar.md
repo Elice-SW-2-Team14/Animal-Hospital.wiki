@@ -7,8 +7,6 @@
 
 
 ## 📖 명세서
-* [API 명세서](API-명세서)
-   + [요청 상태](https://github.com/Elice-SW-2-Team14/Animal-Hospital/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 <details>
 <summary>Restful API 원칙</summary>
