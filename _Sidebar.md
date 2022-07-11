@@ -9,6 +9,14 @@
 ## 📖 명세서
 * [API 명세서](API-명세서)
    + [요청 상태](https://github.com/Elice-SW-2-Team14/Animal-Hospital/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+<details>
+<summary>API 명세서</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+* [병원상태 API](병원상태 API)
+* [병원등록상태 API](병원등록상태 API)
+
+</details>
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
