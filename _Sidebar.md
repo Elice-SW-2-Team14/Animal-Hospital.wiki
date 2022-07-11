@@ -13,7 +13,7 @@
 <summary>API 명세서</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-* [병원상태 API](병원상태 API)
+* [병원상태 API](병원상태API)
 * [병원등록상태 API](병원등록상태 API)
 
 </details>
