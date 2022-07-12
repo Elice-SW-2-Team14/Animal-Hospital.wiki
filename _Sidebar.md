@@ -24,6 +24,8 @@
 * [병원상태 API](병원상태API)
 * [병원등록상태 API](병원등록상태API)
 * [병원태그 API](병원태그API)
+* [병원 API](병원API)
+
 
 </details>
 
