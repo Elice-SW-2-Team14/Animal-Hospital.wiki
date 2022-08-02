@@ -29,6 +29,8 @@
 * [병원예약 API](예약API)
 * [예약상태 API](예약상태API)
 
+* [일반유저, 펫정보, 리뷰 전체 api 폴더](https://documenter.getpostman.com/view/20914545/UzJQpDs8#c59ef153-6b62-4d38-b97b-de404184e10f)
+
 
 </details>
 
